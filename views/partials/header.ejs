@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title><%= pageTitle %> | Random Colors!</title>
+
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<% if (typeof announcement !== "undefined") { %>
+    <p class="announcement">
+        <%= announcement %>
+    </p>
+<% } %>
+
+
+<body>
+    <header>
+        <h1>Random Color Wheel</h1>
+
+        <p>Trying to bring more color into your World</p>
+
+        <nav aria-label="Main navigation">
+            <a href="/">Home</a> |
+            <a
+                href="/about"
+                class="<%= typeof activePage !== 'undefined' && activePage === 'about' ? 'active' : '' %>"
+            >About</a> |
+            <a
+                href="/spin"
+                class="<%= typeof activePage !== 'undefined' && activePage === 'spin' ? 'active' : '' %>"
+            >Spin</a> |
+            <a
+                href="/record"
+                class="<%= typeof activePage !== 'undefined' && activePage === 'record' ? 'active' : '' %>"
+            >Record</a> |
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
